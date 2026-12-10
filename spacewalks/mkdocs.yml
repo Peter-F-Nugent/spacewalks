@@ -5,6 +5,7 @@ theme:
   font: false
 nav:
   - Home: index.md
+  - Guide: guides.md
   - Reference: reference.md
 
 plugins:
