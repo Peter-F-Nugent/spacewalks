@@ -6,7 +6,7 @@ vehicular activity (EVA) datasets.
 Spacewalks contains the `eva_data_analysis.py` script, which:
 
 - Generates a CSV table of EVA summary statistics
-- - Generates a okit showing the cumulative duration of spacewalks over time
+- Generates a okit showing the cumulative duration of spacewalks over time
 
 ## Instillation
 clone repo with 
