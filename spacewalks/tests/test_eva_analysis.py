@@ -1,6 +1,6 @@
 import pytest
-from eva_data_analysis import text_to_duration
-from eva_data_analysis import calculate_crew_size
+from spacewalks/eva_data_analysis.py import text_to_duration
+from spacewalks/eva_data_analysis import calculate_crew_size
 
 
 def test_text_to_duration_float():
